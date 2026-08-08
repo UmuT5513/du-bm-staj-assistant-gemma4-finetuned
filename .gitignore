@@ -1,0 +1,4 @@
+.env
+json_duzce.py
+eval_results/
+__pycache__/

@@ -1,0 +1,5 @@
+accelerate
+peft
+python-dotenv
+torch
+transformers

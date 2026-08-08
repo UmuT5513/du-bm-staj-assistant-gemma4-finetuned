@@ -1,0 +1,180 @@
+Metin:
+
+
+
+Bilgisayar Mühendisliği öğrencilerimizin 5. ve 7. yarıyıllarda BM399 ve BM499 kodlarıyla 25 iş günü staj yapma zorunluluğu bulunmaktadır. Bu sebeple en geç 4. yarıyılın Bahar döneminde ve 6. yarıyılın Bahar döneminde staj yeri aramaya başlayabilirsiniz. Devlet kurumlarında staj başvuruları için Ulusal Staj Programı sayfasını ziyaret ediniz. Özel şirketler için başvuruları bireysel olarak yapmanız gerekmektedir.
+
+Yaz döneminde stajını yapan öğrencilerin stajı takip eden yarıyılda OBS'de staj dersini almaları gerekmektedir. Bunun sonucunda da staj dersinin notu, o dönemi takip eden yarıyılın sonunda transkripte işlenir. OBS'de staj dersini bir kere almışsanız tekrar eden yıllarda aynı staj dersini tekrar almanıza gerek yoktur.
+
+Dekanlık tarafından belirlenen staj tarihlerini SBS sisteminden görebilirsiniz.
+
+Öğrenciler Staj Bilgi Sistemi üzerinden staj başvurusu yapacaklardır. Başvurusunu yapan öğrenciler oluşturulan formun çıktısını alarak staj yapacağı firmaya imzalatmalıdır. Kaşe/imza (Islak imza olacak, Taranmış/Faxlanmış imza kesinlikle kabul edilmeyecektir. Kaşe/Mühür zorunludur) ve kendi İmzasının ve parafının bulunduğu yerleri eksiksiz doldurduktan sonra taranmış belgelerini Staj Bilgi Sistemine giriş yaparak yüklemelidir. Belge yüklenmeden yapılan başvurular değerlendirmeye alınmayacaktır.
+
+Not: Formların İmza/Kaşe kısımları eksik olması durumunda sigorta girişi yapılamamaktadır. Lütfen formlarınızı dikkatlice kontrol ediniz. Ayrıca, firmaya kullanıcı adı ve şifresi gönderileceğinden dolayı firmanın mail adresini doğru girdiğinizden emin olunuz.
+
+Not: Lütfen mail atarak soru sormadan önce aşağıdaki bağlantıya tıklayarak Sık Sorulan Soruları okuyun.
+
+
+
+Staj Bittikten Sonra Yapılacaklar
+
+
+
+    Staj raporunu tüm sayfaları imzalı ve kaşeli olacak şekilde stajınızın bitimi ile başlayan Eğitim-Öğretim döneminin ilk gününden itibaren en geç bir ay (30 gün) içinde SBS'ye yükleyiniz.
+
+    Firma yetkilisinin  firmanın mail adresine giden kullanıcı adı ve şifresiyle giriş yaparak SBS'ye yüklemesi gerekmektedir.
+
+    İlgili formlar [FR23 AN01 AN02] için tıklayınız.
+
+
+
+BM399 Yaz Stajı I ve BM499 Yaz Stajı II Ders Seçimleri 	Stajlar transkriptinizde ders olarak göründüğü için yaptığınız stajlarınıza not girilebilmesi için staj derslerinizi OBS’de almanız gerekmektedir. Her iki staj dersini de OBS’de 1 kere almanız yeterlidir.
+
+
+
+Ara Dönem Stajı
+
+	Ara Dönem Stajı yapacak öğrencilerimiz SBS'den staj dönemlerini kontrol edebilirler. Ara dönem stajına başvurmanız için 4. sınıf öğrencisi olmanız ve transkriptinizde geçer not almadığınız en fazla 2 dersinizin kalmış olması gerekmektedir. Ayrıca bu derslerden devam zorunluluğunuzun olmaması gerekmektedir. Ancak bu şartları sağlıyorsanız ara dönem stajına başvurabilirsiniz.
+
+
+Sıkça sorulan sorular:
+1.  OBS üzerinde daha önceden staj1 veya staj2 dersini almıştım. Çeşitli nedenlerle staj yapamadım. Bu dönem tekrar almam gerekiyor mu?
+Hayır tekrar almanız gerekmiyor. Stajınızı yaptığınızda aldığınız dönem üzerindeki notunuz güncellenecektir.
+2.   Bir yaz döneminde hem Yaz Stajı 1’i hem de Yaz Stajı 2’yi yapabilir miyim?
+Eğer 2 stajınızı da aldığınızda o dönem mezun olacaksanız iki stajınızı da o dönem yapabilirsiniz. Sadece mezun durumundaki öğrenciler iki stajını da aynı dönem yapabilir.
+3.   Staj raporunda kaynak kodları koymamız gerekiyor mu?
+Eğer kaynak kodlarınız kısaysa ekler kısmında koyabilirsiniz. Ancak sayfalarca kaynak kodlarınız varsa staj raporunuza ek olarak kodlarınızı PDF uzantılı tek bir dosyada staj raporu yükler gibi SBS'ye yükleyebilirsiniz.
+4.   Birinci stajımı yaptığım yerde ikinci stajımı yapabilir miyim?
+İlk stajınızdan geliştirdiğiniz projeden farklı bir proje geliştirecekseniz aynı firmada yapabilirsiniz. Ancak staj yaptığınız firmada yazılım, donanım gibi farklı departmanlar olması gerekmektedir.
+5.   Son sınıfım ara dönem stajı yapabilir miyim?
+Eğer son sınıftaysanız ve mezuniyetinize stajlar haricinde 2 dersiniz kalmışsa ve derslerinizde devam zorunluluğunuz yoksa Ara dönem stajına başvurabilirsiniz. Transkriptinizde stajlar hariç geçer not almadığınız en fazla 2 dersiniz olması gerekmektedir. (Proje Tasarımı, Mezuniyet Tezi ve Bitirme Tezi dersleri için devam zorunluluğu aranmaz.)
+6.   Ara dönem stajında birleştirilmiş staj yapabilir miyim?
+Evet. 2 stajınızı da ara dönem stajında yapmak istiyorsanız ikisini birleştirip yapabilirsiniz. Bunun için dekanlık tarafından ilan edilen staj dönemlerinden birinin başlangıç tarihinden itibaren 50 iş günü sayarak stajınızın başlangıç ve bitiş tarihlerini belirleyebilirsiniz. Bu 50 iş günü içerisinde resmi tatil günleri hariç tutulmalıdır.
+7.   Staj defteri de yazmalı mıyım?
+Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü öğrencilerimiz staj yaptıklarında staj raporu yazmaktadır. Teknoloji fakültesinden gelen bilgisayar mühendisliği bölümü öğrencilerimiz ise staj defteri yazmaktadır. Staj raporu hazırlama kitapçığı bölüm sitemizde bulunmaktadır.
+8.   Stajda proje geliştirme zorunluluğu var mı?
+Evet, öğrencilerimiz yaptıkları stajları boyunca bir proje(yazılımsal veya donanımsal) geliştirmelidir. Staj yapılan şirket bir proje vermediyse öğrencilerimiz daha önceden bilmediği bir teknolojiyi öğrenip kendileri bu alanda bir proje geliştirebilir. Geliştirdikleri projenin yetkinliğini ve kontrolünü staj yaptıkları yerdeki mühendislere onaylatabilir. Proje geliştirilmeden staj yapan öğrencilerimiz staj raporları değerlendirildiğinde staj komisyonu tarafından mülakata çağrılabilir.
+9.   SBS (Staj bilgi sistemi) üzerinden ne zamana kadar staj başvurusu yapılabilir?
+Stajlara başvuru SBS üzerinden yapılmaktadır. Sistemde staj yapılabilecek dekanlık tarafından belirlenen farklı dönemler bulunmaktadır. Öğrenciler kendi belirledikleri staj döneminin başlangıç tarihinden en geç 10 gün öncesine kadar ilgili dönemde yapacağı staja başvurabilir. 10 gün öncesinde sistem kapanmaktadır ve yeni başvurular alınmamaktadır.
+10. Yaz okulunda açılan staj1 ve staj2 ‘yi seçmem gerekiyor mu?
+Eğer staj1 ve staj 2 ‘yi yapmanız gereken dönemi geçirmiş iseniz( staj 1 4. Dönem sonunda yapılır ve 5. Dönem ders seçiminde seçilir. Staj değerlendirmesi de dönem sonunda girilir. Stajı öğrenci yapsın yada yapmasın seçmek zorunda olduğu halde yapmadığı için AKTS kullanmak için seçmedi ise transkriptte yer almaz) transkriptinizde yer almıyor ancak staj1 ve/veya staj2’ yi bu yaz döneminde yapacak iseniz(ödev/proje şeklinde staj da dahil) staj1 ve staj2 yi seçmeniz gerekiyor. Ancak daha önceden staj1 veya staj2 dersini OBS'de aldıysanız bir kere daha almanıza gerek yoktur.
+11. Staj kodu olarak ne yazmamız gerekiyor?
+Staj 1 için BM399, staj 2 için BM499 yazmanız gerekiyor.
+12. "Zorunlu stajlarımdan ayrı olarak gönüllü staj yapmak istiyorum.", "Stajımı uzatmak istiyorum.", "Belirlenen dönemlerden farklı tarihlerde staj yapmak istiyorum." gibi nedenlerle okul tarafından sigortam karşılanıyor mu?
+Hayır bu durumlarda okul tarafından sigorta yapılmıyor.
+13. Staj raporunu teslimi nasıl ve ne zaman olmalı?
+Staj raporunuzu yazdıktan sonra imza/kaşe onayının ardından tarayarak SBS'ye yüklemeniz gerekmektedir. Sistemde yüklemek için son bir tarih bulunmamaktadır. Yazın yapılan stajlar güz dönemi başlangıcında staj komisyonunun belirlediği tarihte değerlendirilecektir. Bu nedenle yazın staj yaptıysanız raporunuzu yeni güz döneminin başlangıcından itibaren yaklaşık 30 gün sonrasına kadar yükleyebilirsiniz. Çünkü staj komisyonu, güz dönemi başladıktan yaklaşık 30 gün sonra toplanıp staj raporlarını değerlendirmektedir. Okula çıktısını getirmenize gerek yoktur. Eğer mezun durumundaysanız stajlar dışında bir dersiniz yoksa raporunuzu sisteme yükledikten sonra bölümdeki staj komisyonuna mail atarak raporunuzun değerlendirilmesini talep ediniz. Mezun durumunda değilseniz raporunuz diğer tüm raporlarla birlikte yeni güz dönemi başlangıcında değerlendirilecektir.
+14. Fakülte no alanına ne yazmalıyım?
+Fakülte no alanına öğrenci numaranızı yazmanız gerekiyor.
+15. Staj raporunda imza/kaşe nasıl olmalı?
+Staj raporunuzda en az 1 kaşe, her sayfasında da imza olması gerekmektedir.
+16. Raporumu sisteme yükledim, ancak hala değerlendirilmedi, ne zaman değerlendirilir?
+Eğer mezun durumunda değilseniz yazın yaptığınız staj yeni dönem başladığında staj komisyonu toplanır ve tüm raporları değerlendirir. Dolayısıyla mezun durumunda değilseniz raporlarınız staj komisyonu inceleyene kadar beklemede kalır.
+17. Sbs'ye staja başvururken belgeler nasıl olmalı?
+Staja başvurduğunuz evrakın çıktısını mümkünse renkli olarak alın. Fotoğraf yapıştırmanız gerekmektedir. Ayrıca kendi imzanızın ve firma imzasının eksiksiz olması gerekmektedir.
+18. Staj raporundan başka hangi formlar doldurulmalı, süresi var mı?
+Mühendislik Fakültesi Bilgisayar Mühendisliği'nde staj yapan öğrencilerimizin staj yaptıkları firmaların kendisine tanımlanan kullanıcı adı ve şifreleriyle SBS'ye giriş yaparak anket bilgilerini doldurması gerekmektedir.
+19. Ara dönem stajı yaparken ders alabilir miyiz?
+Ara dönem stajıyla birlikte ders alınamaz. Sadece staj yapılabilir. Stajlar dışında en fazla 2 dersi kalmış öğrenciler ara dönem stajı yapabilir. (Proje Tasarımı, Mezuniyet Tezi ve Bitirme Tezi dersleri için devam zorunluluğu aranmaz.)
+20. Sadece tek dersi ve stajı kalan öğrenci, tek/çift ders sınavına girebilir mi?
+Öğrenci staj dersine hiç kayıtlanmamış ise tek/çift sınavına girme hakkı yoktur.Ancak öğrenci daha önce staj dersini alıp "YZ" notu almış ise tek/çift sınavına başvuruda bulunabilir. Tek/çift sınavına kadar staj dosyası, mükalat vs. işlemleri tamamlayıp, tek/çift sınavına başvuranlar "tek/çift mezunu " olabilir.
+Tek dersi ve bahar yarıyılından stajı kalan öğrenci tek/çift sınavına sadece dersten girebilir. Bahar yarıyılında Katkı Payı/Öğrenim Ücreti ödeyerek Staj dersine kayıt yapabilir.
+21. Bir dersi FF veya FD olup, diğer dersi DVZ olan veya hiç alınmamış dersler için, tek/çift sınav hakkı verilebilir mi?
+Yarıyıl içinde bir dersin devam şartını yerine getirmeyen öğrencilere, DVZ notu verilir. Bu öğrenciler, yarıyıl sonu ve tek/çift ders sınavına alınmazlar. Hiç alınmamış dersler için tek/çift ders sınav hakkı verilmez. Bu koşullar her iki ders içinde sağlanmalıdır.
+22. Staj dersi ders planında yer alan dönemden farklı bir dönemde açılabilir mi?
+Dersler programda bulunduğu yarıyılda alınır.
+23. Stajını tamamlamayan öğrenci mezuniyet başarı sıralamasına girebilir mi?
+Öğretim programlarında gösterilen derslere devam edip tamamından başarılı olmuş, Yönetmelik ve ilgili diğer mevzuat hükümlerinde yer alan bütün çalışmaları tamamlamış olan öğrenci, mezun olmaya hak kazanır. Başarı sıralaması mezuniyete hak kazanmış öğrenciler arasında yapılır.
+24. İşyeri Stajı Kabul ve Sözleşme Formunda  Sigorta durumu kısmında şuanda öğrenci olduğum için aileden faydalanıyorum olarak yaptım. Ancak okul sigortamı yapacağı için bunu değiştirmem gerekiyor mu?
+Doğru işlem, okulun sigorta yapması için aileden faydalanıyorum demeniz gerekmektedir.
+25.  Staj sonunda staj raporu için okula imzalatmam gerekiyor mu?
+Okula imzalatmanıza gerek yok, firma imzalı raporunuzu tarayıp sbs'ye yüklüyorsunuz.
+26. Staj süreci nasıl oluyor, anlatabilir misiniz?
+Staj yapacağınız firmayla tarihlerle birlikte anlaştıktan sonra SBS'ye girerek staj bilgilerini ve firma bilgilerini doldurarak belgeyi çıkartıyorsunuz. Çıktı aldığınız belgeyi firmayla birlikte imzaladıktan sonra tarayip tekrar SBS'ye yüklüyorsunuz. Başvurunuz onaylandıktan sonra ilgili tarihlerde stajinizi firmaya giderek yapıyorsunuz. Stajiniz bittikten sonra staj raporu yazarak firmaya imzalatip tarayıp SBS'ye yüklüyorsunuz. Başka yapacağınız birşey yok.
+27. Başvurumda firma onaylandı ancak staj defteri onayı bekleniyor yazıyor. Bu ne anlama geliyor?
+Firma onaylandı demesi başvurunuzun onaylandığını gösteriyor. Artık stajınızı yapabilirsiniz. Stajınızı yapıp bitirdikten sonra staj defterinizi de tarayıp sisteme yüklediğinizde staj defteriniz de onaylanacaktır.
+28. Staj1 veya staj2'den hangisini seçmeliyim?
+İlk defa staj yapıyorsanız staj1, ikinci stajınızı yapacaksanız staj2 seçmeniz gerekiyor.
+29. Ücret alarak staj yapacağım, nelere dikkat etmem lazım, farklı olarak ne yapmam gerekiyor?
+Ücret alarak yaz stajı yapacaksanız öncelikle Sbs'de staja başvururken çıktı alıp firmayla beraber imzalayacağınız belgede IBAN bilgilerinin yazması gerekiyor. Bunun dışında normal stajdan tek farkı ise dekontların aslının dekanlığa elden teslim edilmesi ve kopyasının da maille gönderilmesi gerekiyor. Bu aşamaların daha detaylı olarak anlatımı yine bölüm web sayfamızda vardır. Orayı incelemeniz fayda sağlayacaktır.
+30. SBS'den doldurup çıkarttığımız belgeyi firmayla birlikte imzaladıktan sonra sisteme yüklemeden önce bölüme de getirip imzalatmama gerek var mı?
+Hayır, bölüme imzalatmanıza gerek yok, firma ve sizin imzalarınız tamamsa SBS'ye yükleyebilirsiniz.
+31. SBS'ye yükleyeceğim başvuru belgesinde bazı bilgileri elle doldurdum, bu sorun olur mu?
+Hayır, bu sorun olmaz.
+32. Staj yapacağım firma uzun dönem stajyer kabul ediyor. Bu durumda sigortamı okul karşılıyor mu?
+Hayır, üniversite 25 günlük sigorta karşılıyor.
+33. Staj başvurunda neden "Staj Yapılacak Yerin Hesap Bilgileri" isteniyor?
+Bu bilgiler ücretli staj yapacak öğrenciler için. Eğer stajınızı ücret almadan yapacaksanız bu bilgileri doldurmanıza gerek yok.
+34. Staj Yapılacak firmada kaç mühendis olmalı ve hangi mühendislerin olması gerekiyor?
+Staj yapacağınız firmada en az 1 tane Bilgisayar / Yazılım / Bilişim Sistemleri / Elektrik-Elektronik mühendisi olması gerekmektedir. ( Firmada Mekatronik/Biyomedikal/Endüstri mühendisi olması durumunda ; yazılım , donanım , siber güvenlik , yapay zeka gibi Bilgisayar Mühendisliği alanında çalışıyor ise, bu firmalarda da staj yapabilirsiniz.)
+35. Staj dönemlerinin tarihleri ne zaman belli olur?
+Staj dönemleri dekanlık tarafından Eğitim-Öğretim yarıyılının başında belirlenmekte ve SBS'ye işlenmektedir.
+Staj yapacağınız firmada en az 1 tane Bilgisayar / Yazılım / Bilişim Sistemleri / Elektrik-Elektronik mühendisi olması gerekmektedir. ( Firmada Mekatronik/Biyomedikal/Endüstri mühendisi olması durumunda ; yazılım , donanım , siber güvenlik , yapay zeka gibi Bilgisayar Mühendisliği alanında çalışıyor ise, bu firmalarda da staj yapabilirsiniz.)
+36. Staj raporumu Sbs'ye yükledim ancak herhangi bir gelişme olmadı. Ne zaman incelenecek?
+Eğer mezun durumunda değilseniz stajinizin değerlendirilmesi stajınızı takip eden eğitim öğretim yarıyılının başlamasından itibaren 1 ay sonra gerçekleştirilecektir.
+37. Stajımı uzatmak istiyorum, mümkün müdür?
+Okul tarafından stajınız için maksimum 25 iş günü sigorta girişi yapılmaktadır. Bu nedenle stajınızı 25 iş gününden fazla uzatamazsınız.
+38. İki stajımı da tamamladım. Ulusal Staj Programı kapsamında ek olarak bir daha staj yapabilir miyim?
+Üniversite tarafından 3. bir staj için sigorta yapılmıyor; ancak Ulusal Staj Programı kapsamında ek staj yapabilirsiniz.
+39. Mühendislik Fakültesinde Bilgisayar Mühendisliği öğrencisiyim. Staj raporumu sisteme yüklerken staj defteri yükle seçeneğini seçmeli miyim?
+Evet staj defteri yükle seçeneğini seçmelisiniz.
+40. Firma IBAN bilgilerinin neden gerekli olduğunu soruyor. Hesap bilgileri neden gerekli?
+Stajınızdan yaptığınız firma devlet desteğinden faydalanmak istiyorsa bu bilgiler gerekli. Yoksa doldurmanıza gerek yok.
+41. Sadece staj dersi kalan öğrencilerin harç ücreti yatırması gerekiyor mu?
+1-Öğrenci staj dersine daha önceden kayıtlanmış ise; normal öğretim süresi bitimini takip eden eğitim-öğretim döneminin başına kadar (yaz okulu dahil) stajını bitiremeyen öğrencilerin yeni dönemde harç ücreti yatırarak staj dersine kayıtlanmadan en son kayıtlandığı dönemdeki staj notuna girilmesi,
+2-Öğrenci staj dersine ilk kez kayıtlanacak ise, normal öğretim süresi bitimini takip eden eğitimöğretim döneminin başına kadar stajını bitiremeyen öğrencilerden yeni dönemde harç ücreti yatırarak staj dersine kayıtlanması ve notunun dönem sonu sınavları ile birlikte girilmesi,
+3-Normal dönemde staj dersini seçmeyip, yaz okulunda sadece staj dersini alan öğrencilerin ise, yaz okulu ücreti yerine normal dönem ücreti yatırması gerekmektedir.
+42. Staj raporunu staj anında mı yazmalıyım yoksa stajdan sonra mı yazmalıyım?
+Bu size bağlı. Stajınızı yaparken de yazabilirsiniz. Sonra da yazabilirsiniz.
+43. İki stajımı birleştirip 50 iş günü staj yapmak istiyorum. Nasıl başvuru yapacağım?
+50 iş günü stajı mezun durumundaki öğrencilerimiz yapabilmektedir. Eğer mezun durumunda iseniz staj yapacağınız tarihleri belirleyin. Mühendislik Fakültesi web sayfasında formlar kısmında bulunan Staj Kabul ve Sözleşme Formunu indirip doldurarak firmayla birlikte imzaladıktan sonra Staj Komisyonunda görevli hocalardan da imza alıp formu Bölüm Sekreteri Gökhan Turan beye teslim edebilirsiniz. İki staj için ayrı ayrı başvurmanıza gerek yok. 50 iş günü staj yaptığınızda iki stajınız için de değerlendirme yapılacaktır.
+44. SBS'de "Staj yapılacak yerin personel sayısı" istenmektedir. Bu bilgilerin hepsini girmem gerekir mi?
+Yönetmelik gereği staj yapacağınız firmada mühendis olması gerekmektedir. Dolayısıyla staj komisyonu, staj başvurunuzu değerlendirirken buradaki mühendis sayısı bilgisine bakacaktır. Mühendis sayısı bilgisini araştırıp girmeniz gerekmektedir. Ancak diğer personel bilgilerini de mümkün olduğunca girmeye özen gösterelim. Bahsedildiği gibi bu bilgiler arasında en önemlisi mühendis sayısı bilgisidir.
+45. Firma SBS'deki staj dönemlerinden farklı tarihlerde stajyer kabul ediyor. Staja nasıl başvuru yapacağım?
+Eğer SBS'deki staj dönemlerinden farklı tarihlerde staj yapmayı talep ediyorsanız, staj komisyonunun firmayı uygun bulması durumunda başvurunuzu SBS'den değil başvuru evraklarınızı bölüm sekreterliğine teslim ederek yapmanız gerekmektedir. Mühendislik Fakültesi web sayfasında formlar kısmında bulunan Staj Kabul ve Sözleşme Formunu indirip doldurarak firmayla birlikte imzaladıktan sonra Staj Komisyonunda görevli hocalardan da imza alıp formu Bölüm Sekreteri Gökhan Turan beye teslim edebilirsiniz.
+46. Dönem içinde staj dönemleri olacak mı. Tarihler açıklanacak mı?
+Dönem içlerinde ara dönem staj tarihleri açılıyor. Ara dönem başvuru şartlarını sağlayan öğrenciler başvurabiliyor.
+47. Staj dersini aldım. Derste yoklama olacak mı?
+Staj dersini aldığınızda ders anlatılmıyor. Dolayısıyla yoklama yok. Staj yaptığınızda staj dersini almalısınız ki transkriptinizde staj dersiniz görünsün ve not girilebilsin.
+48. SBS'de staja başvururken yükleyeceğim başvuru evrakında nelere dikkat etmeliyim?
+İlk sayfaya fotoğraf eklenmesi gerekir. İlk sayfada öğrencinin imzası olması gerekir. Ayrıca her sayfada ilgili yerlere öğrenci imzası/parafı eklenmesi gerekir. Mühendis sayısının personel sayıları kısmına yazılması gerekir.
+49. Geçen senelerde staj yapmıştım ve herhangi bir sebeple stajım kabul görmemişti. Tekrar aynı şekilde mi başvuru yapacağım ve okul tekrar sigortamı karşılayacak mı?
+Evet tekrar aynı şekilde başvuru yapılıyor ve okul sigortayı karşılıyor.
+50. Firma SGK işe giriş bildirgesini istedi. Bu belgeyi nereden temin edebilirim?
+Sigorta girişiniz yapıldıktan sonra bu belgeyi Kemal Çelik beyden mail yolu ile temin edebilirsiniz. kemalcelik@duzce.edu.tr
+51. Ara dönem stajı nasıl oluyor 2 zorunlu staj da ara dönemde yapılabilir mi, ara dönem stajının zamanı son sınıfta güz - bahar arasında mı yoksa yazın mı yapılıyor?
+Ara dönem stajı güz veya bahar yarıyılı içinde yapılan staj demektir. Eğer ara dönem staj şartını sağlarsanız 2 stajinizi da ara dönem stajı olarak birleştirip dönem içinde yapabilirsiniz.
+52. Staja başvururken sigortam yok seçmiştim, ancak şuan sigortam var bir yerde çalışıyorum. Herhangi bir değişiklik yapmama gerek var mı?
+Hayır, bir değişiklik yapmanıza gerek yok. Bu durum sorun teşkil etmiyor.
+53. Staj yaptığım firmaya kullanıcı adı ve şifre bilgileri gelmemiş. Tekrar gönderebilir misiniz?
+Şirketin yüklemesi gereken formları SBS Sistemi Anasayfasındaki Firma Kayıt veya Şifreyi Unuttum(Firma) butonlarını kullanarak sisteme giriş yapıp yüklemesi gerekir. Bu şekilde çözüm olmazsa Öğrenci ekranındaki "Şifremi Unuttum" (Firma) seçeneği de kullanılabilir.
+54. Staj başvurumu tarihler uymadığı için elden gerçekleştirmiştim. Firma yetkilisi Form2 ve Form3A belgelerini sbsden kaydım olmadığı için yükleyemez. Ne yapmam gerekir?
+Şirketin yüklemesi gereken formları SBS Sistemi Anasayfasındaki Firma Kayıt veya Şifreyi Unuttum(Firma) butonlarını kullanarak sisteme giriş yapıp yüklemesi gerekir. Bu şekilde çözüm olmazsa Öğrenci ekranındaki "Şifremi Unuttum" (Firma) seçeneği de kullanılabilir.
+55. Staj belgesini kendimiz imzaladıktan sonra firma bu belgelere ıslak imza atmak zorunda mı? E-imza kabul ediliyor mu ve sadece imza mı gerekiyor kaşe vs başka bir zorunluluk bulunuyor mu?
+Kaşe olması gerekiyor. Elektronik olarak imza olabilir.
+56. Staj bittikten sonra iş yerine gelen mailde sbs’ye giriş yapıldığında sbs’de gerekli formlar eklenmiş olucak mı acaba yoksa biz firmaya hangi formları doldurması gerektiğini söylememiz mi gerekiyor, ikinci sorum ise staj bittikten hemen sonra mail yollanmakta mıdır?
+ Gelen maildeki bilgilerle giriş yapıldıgında formlar hazır olacaktır. Mail gelmezse 53. maddedeki cevap geçerlidir.
+57. Projenin gereksinim ve ölçütleri nelerdir, yaptığım projenin yeterli olup olmadığını nasıl anlayabilirim?
+Geliştirdiğiniz projenin, ürünün, yazılımın size ait olması (özgün) olması gerekmektedir. Herhangi bir kaynaktan hazır olarak temin ettiğiniz bir ürün anlaşılırsa staj kapsamında değerlendirilemez. Sizin bir katkınızın, emeğinizin olduğu ürünler staj kapsamında değerlendirilebilir. Bu ürün firmanın stajda size görev olarak verdiği Bilgisayar Mühendisliği kapsamındaki projeler olabilir. Eğer firma size proje vermediyse öğrencilerimiz daha önceden bilmediği bir teknolojiyi öğrenip kendileri bu alanda bir küçük çapta da olsa proje geliştirebilir. Geliştireceğiniz projenin minimum gereksinim olarak bir sınırlama yoktur.
+58.SBS de staj durumu; Firma Onaylandı, Staj defteri onayı bekleniyor yazıyor, yapmam gereken birşey var mıdır ?
+Stajinizi yapmanız ve stajiniz bittiğinde raporunuzu tarayıp sisteme yüklemeniz gerekmektedir.
+59. Staj raporumu da sisteme yükledim. Staj yaptığım şirketin e-posta adresine gönderilen staj bilgi sistemi için kullanıcı adı ve şifreyi alabilir miyim?
+Şirketin yüklemesi gereken formları SBS Sistemi Anasayfasındaki Firma Kayıt veya Şifreyi Unuttum(Firma) butonlarını kullanarak sisteme giriş yapıp yüklemesi gerekir. Bu şekilde çözüm olmazsa Öğrenci ekranındaki "Şifremi Unuttum" (Firma) seçeneği de kullanılabilir.
+60. Şirket tarafından doldurulacak olan formları ayrı ayrı sbs sistemine yükledim. Bu durum bir sıkıntı yaratır mı?
+Evet sorun olur. Şirketin yüklemesi gereken formları SBS Sistemi Anasayfasındaki Firma Kayıt veya Şifreyi Unuttum(Firma) butonlarını kullanarak sisteme giriş yapıp yüklemesi gerekir. Bu şekilde çözüm olmazsa Öğrenci ekranındaki "Şifremi Unuttum" (Firma) seçeneği de kullanılabilir.
+61. Staj raporumu sisteme yükledim. Staj defteri onayı bekleniyor yazıyor sistemde. Ne zamana kadar böyle yazacak?
+Staj komisyonu dönem basladıktan yaklasık 30 gün sonra toplanarak yapılan stajları değerlendirmektedir. Bu değerlendirme yapılana kadar yapılan stajlar kontrol edilmemektedir. Dolayısıyla sistemde staj defteri onayı bekleniyor yazması normaldir. Staj komisyonu toplanıp raporları değerlendirdikten sonra yaptığınızın stajın değerlendirme notu olarak transkriptinizde ya YZ ya da YT olarak not girişi yapılacaktır.
+62. Yaz dönemi boyunca staj yapmadım. Yaz donemi staj dersini bu dönem almam gerekiyor mu, yoksa staj yapmadığım için dersi ilerleyen dönemlerde mi almam lazım mı?
+Staj yapmasanız da staj dersini 1 kere alın. Transkriptinizde bulunsun. Almanızda sorun yok. Staj dersini hiç almamanız problem oluşturur çünkü staj notunuz transkriptinize işlenemez. Staj yaptığınızda stajınız değerlendirilecek ve transkriptinizde YZ görülen notunuz stajınız başarılıysa YT olarak değiştirilecektir.
+63. Daha önceki senelerde ders seçimi yaparken Yaz Stajı 1 ve Yaz Stajı 2'yi seçmiştim. Ancak stajları daha yapmadım. Şimdi ders seçimi yaparken Yaz Stajı 1'i alman gerekiyor diye uyarı veriyor. Ders seçimine sadece Yaz Stajı 1'i mi eklemem gerek yoksa Yaz Stajı 2'yi de seçmem gerekli mi?
+Sistem kaynaklı yaşanan sorunlar nedeniyle ders kayıt zamanında Yaz Stajı derslerini mecburen tekrar almak durumunda kalıyoruz. Bu hususta önemli olan şudur. Transkriptinizde Yaz Stajı 1 ve Yaz Stajı 2 dersini 1 kere almış olmanız gereklidir ve yeterlidir. Yaz stajı derslerinin farklı dönemlerde tekrar tekrar alınması sorun oluşturmaz. Alınırsa da problem olmaz.
+Sadece, staj dersi (dersleri), ders kaydında seçmeniz gereken aktsyi doldurduğu için, sizin diğer derslerinizi almaya AKTS'niz yetmiyor ise bu durumda sistem sizi staj dersi almaya zorluyorsa staj dersini alın, ders kaydınız onaylansın. Ardından ekle-bırak haftasında danışman hocanızla iletişime geçerek ders kaydınızda staj dersini daha önceden aldığınızı, staj dersinin listeden çıkarılmasını ve almak istediğiniz diğer dersi listeye eklemek istediğinizi belirtin. Ders kayıt formu doldurarak bu işlemleri gerçekleştirebilirsiniz.
+64. Stajdan sonra staj sicil fişi ve işveren değerlendirme anketi dışında herhangi bir form yüklememiz gerekiyor mu sisteme?
+Hayır SBS'ye stajdan sonra başka belge yüklenmiyor.
+65. Staj raporumu ciltletip okula getirmem zorunlumu yoksa raporu imzalı bir şekilde sisteme yüklesem yeterli mi?
+SBS'ye yüklemeniz yeterlidir.
+66.  Yaz stajımı ücretli yaptım ancak okula ve şirkete vermem gereken bi belge var mı bilmiyorum. Devlet destekli ücretli staj için şirket ve öğrenci tarafından hangi belgeler gereklidir?
+Mühendislik fakültesi web sitesinde bulunan aşağıdaki linkteki sayfada yazan evrakları doldurarak orada yazan mail adresine göndermeniz gerekmektedir.
+https://mf.duzce.edu.tr/sayfa/967a/yaz-staji
+67. İngilizce bölümde staj raporları nasıl yazılmalıdır?
+İngilizce bölümde okuyan öğrencilerin Staj Raporlarını İngilizce olarak hazırlaması gerekmektedir.
