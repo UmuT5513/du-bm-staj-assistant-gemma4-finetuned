@@ -5,7 +5,6 @@ Bu proje, Düzce Üniversitesi Bilgisayar Mühendisliği Bölümü staj sürecin
 ## Hugging Face Bağlantıları
 - Veri seti: [umutagrmn/duzce-bm-staj-sikca-sorulan-sorular](https://huggingface.co/datasets/umutagrmn/duzce-bm-staj-sikca-sorulan-sorular)
 - LoRA modeli: [umutagrmn/gemma_4_2b_lora](https://huggingface.co/umutagrmn/gemma_4_2b_lora)
-- Model card: [MODEL_CARD.md](MODEL_CARD.md)
 
 
 ## Kullanım Örneği
